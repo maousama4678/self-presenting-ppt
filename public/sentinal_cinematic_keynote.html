@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SENTINAL · Intelligence Core — Animated Hinglish Keynote PPT</title>
+  <meta name="description" content="SENTINAL Hinglish Cyberbullying Shield — 17-Slide Animated Pink-to-Orange Keynote with Ringless 3D Orb & Gen Z Live Section Narration" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-display: 'Clash Display', 'Satoshi', system-ui, sans-serif;
+      --font-sans: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+      --bg: #09040A;
+      --surface: rgba(18, 8, 16, 0.84);
+      --surface-alt: rgba(28, 12, 23, 0.72);
+      --ink: #F5DEE4;
+      --ink-strong: #FFF8F6;
+      --ink-muted: #C29AA5;
+      --rule: rgba(255, 198, 212, 0.12);
+      --rule-strong: rgba(251, 113, 133, 0.42);
+      --accent: #FB7185;
+      --accent-2: #F97316;
+      --shadow: 0 24px 56px -24px rgba(0, 0, 0, 0.88);
+    }
+
+    [data-light="true"] {
+      --bg: #FFF6F4;
+      --surface: rgba(255, 255, 255, 0.92);
+      --surface-alt: rgba(255, 242, 238, 0.88);
+      --ink: #3B1A26;
+      --ink-strong: #1C0A12;
+      --ink-muted: #7C4D5D;
+      --rule: rgba(157, 23, 77, 0.12);
+      --rule-strong: rgba(234, 88, 12, 0.42);
+      --accent: #DB2777;
+      --accent-2: #EA580C;
+      --shadow: 0 20px 44px -22px rgba(157, 23, 77, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 450ms cubic-bezier(0.22, 1, 0.36, 1), color 320ms ease;
+      user-select: none;
+    }
+
+    body {
+      background-image:
+        radial-gradient(58% 52% at 14% 14%, rgba(236, 72, 153, 0.12) 0%, rgba(236, 72, 153, 0) 70%),
+        radial-gradient(54% 50% at 86% 86%, rgba(249, 115, 22, 0.12) 0%, rgba(249, 115, 22, 0) 72%);
+    }
+
+    /* Fullscreen Ringless 3D WebGL Orb Canvas */
+    #orbCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Ambient floating sunset particles (pure GPU CSS) */
+    .ambient-motes {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .mote {
+      position: absolute;
+      border-radius: 999px;
+      opacity: 0.28;
+      will-change: transform, opacity;
+      animation: moteFloat var(--dur, 14s) ease-in-out infinite alternate;
+    }
+    @keyframes moteFloat {
+      0% { transform: translate3d(0, 0, 0) scale(0.9); opacity: 0.14; }
+      50% { opacity: 0.36; }
+      100% { transform: translate3d(var(--dx, 32px), var(--dy, -44px), 0) scale(1.18); opacity: 0.16; }
+    }
+
+    /* Top Minimal Header */
+    .topbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 54px;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      border-bottom: 1px solid var(--rule);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-strong);
+      cursor: pointer;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #EC4899, #F97316);
+      box-shadow: 0 0 12px rgba(249, 115, 22, 0.65);
+    }
+    .top-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 6px 12px;
+      cursor: pointer;
+      transition: transform 200ms ease, border-color 220ms ease, background 220ms ease, color 220ms ease;
+    }
+    .pill-btn:hover {
+      border-color: var(--accent);
+      color: var(--ink-strong);
+      transform: translateY(-1px);
+    }
+    .pill-btn.active {
+      background: linear-gradient(105deg, #EC4899, #FB7185, #F97316);
+      border-color: transparent;
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px -8px rgba(249, 115, 22, 0.55);
+    }
+
+    /* Voice HUD Capsule */
+    .voice-hud {
+      position: fixed;
+      top: 64px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-10px);
+      z-index: 45;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 280ms ease, transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+      max-width: calc(100vw - 24px);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .voice-hud.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .eq-bars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5px;
+      height: 16px;
+    }
+    .eq-bar {
+      width: 2.5px;
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #EC4899, #F97316);
+      transform-origin: center;
+    }
+    .voice-hud.speaking .eq-bar {
+      animation: eqPulse 620ms ease-in-out infinite;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 110ms; }
+    .eq-bar:nth-child(3) { animation-delay: 220ms; }
+    .eq-bar:nth-child(4) { animation-delay: 330ms; }
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.5); opacity: 0.65; }
+      50% { transform: scaleY(2.1); opacity: 1; }
+    }
+    .hud-divider {
+      width: 1px;
+      height: 14px;
+      background: var(--rule);
+    }
+    .voice-chip {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 200ms ease;
+    }
+    .voice-chip:hover { color: var(--ink-strong); }
+    .voice-chip.active {
+      background: linear-gradient(105deg, #EC4899, #F97316);
+      color: #FFFFFF;
+    }
+    .beat-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .beat-dot {
+      height: 7px;
+      width: 7px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(251, 113, 133, 0.3);
+      cursor: pointer;
+      transition: width 280ms cubic-bezier(0.16, 1, 0.3, 1), background 240ms ease;
+    }
+    .beat-dot.active {
+      width: 22px;
+      background: linear-gradient(90deg, #EC4899, #F97316);
+    }
+
+    /* Main Stage Layout — Transforms into Dynamic Split-Stage when Orb Speaks! */
+    .stage-shell {
+      position: relative;
+      z-index: 15;
+      width: 100%;
+      height: 100%;
+      padding: 58px 28px 54px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: padding 480ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .slide-deck {
+      position: relative;
+      width: 100%;
+      max-width: 1320px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Standard Slide Panel */
+    .slide-frame {
+      width: 100%;
+      max-height: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      transition: transform 540ms cubic-bezier(0.16, 1, 0.3, 1), opacity 420ms ease;
+    }
+
+    /* Split-Stage Speaking Choreography: Left open stage for Ringless Orb, Right animated PPT sections */
+    body.split-stage .slide-frame {
+      grid-template-columns: minmax(280px, 0.88fr) minmax(420px, 1.12fr);
+    }
+
+    .orb-gutter {
+      display: none;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: 460px;
+      padding: 16px;
+      pointer-events: none;
+    }
+    body.split-stage .orb-gutter {
+      display: flex;
+    }
+
+    .orb-caption-box {
+      pointer-events: auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 20px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      animation: kineticRise 440ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .orb-caption-kicker {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: linear-gradient(95deg, #EC4899, #FB7185, #F97316);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .orb-caption-text {
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    /* Slide Content Container */
+    .ppt-panel {
+      position: relative;
+      width: 100%;
+      max-height: calc(100vh - 118px);
+      overflow-y: auto;
+      padding: 2px 4px 6px 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* 8 Distinct Kinetic Slide Enter Modes */
+    .ppt-panel.anim-rise { animation: animRise 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-glide { animation: animGlide 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-sweep { animation: animSweep 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-drop { animation: animDrop 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-bloom { animation: animBloom 540ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-curtain { animation: animCurtain 540ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-folio { animation: animFolio 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .ppt-panel.anim-fade { animation: animFade 480ms ease-out both; }
+
+    @keyframes animRise { from { opacity: 0; transform: translate3d(0, 32px, 0) scale(0.985); } to { opacity: 1; transform: none; } }
+    @keyframes animGlide { from { opacity: 0; transform: translate3d(46px, 0, 0) scale(0.985); } to { opacity: 1; transform: none; } }
+    @keyframes animSweep { from { opacity: 0; transform: translate3d(-44px, 0, 0); } to { opacity: 1; transform: none; } }
+    @keyframes animDrop { from { opacity: 0; transform: translate3d(0, -28px, 0) scale(0.99); } to { opacity: 1; transform: none; } }
+    @keyframes animBloom { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+    @keyframes animCurtain { from { opacity: 0; transform: translate3d(0, 22px, 0) scale(1.02); } to { opacity: 1; transform: none; } }
+    @keyframes animFolio { from { opacity: 0; transform: translate3d(30px, 12px, 0) rotate(0.4deg); } to { opacity: 1; transform: none; } }
+    @keyframes animFade { from { opacity: 0; transform: scale(1.015); } to { opacity: 1; transform: none; } }
+    @keyframes kineticRise { from { opacity: 0; transform: translate3d(0, 14px, 0); } to { opacity: 1; transform: none; } }
+
+    .slide-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .headline {
+      margin-top: 6px;
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.3vw, 44px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      word-spacing: 0.14em;
+      color: var(--ink-strong);
+    }
+    [data-light="true"] .headline {
+      text-shadow: 0 2px 24px rgba(255, 246, 244, 0.92), 0 0 8px rgba(255, 246, 244, 0.72);
+    }
+    .spectrum-text {
+      background: linear-gradient(105deg, #EC4899 0%, #FB7185 48%, #F97316 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    [data-light="true"] .spectrum-text {
+      background: linear-gradient(105deg, #BE185D 0%, #E11D48 50%, #EA580C 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .slide-summary {
+      margin-top: 8px;
+      max-width: 680px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    /* Animated Beat Progress Rail */
+    .beat-progress-track {
+      height: 3px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(251, 113, 133, 0.14);
+      overflow: hidden;
+    }
+    .beat-progress-fill {
+      height: 100%;
+      width: 25%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #EC4899, #FB7185, #F97316);
+      transition: width 460ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Animated Synchronized Slide Sections Grid */
+    .sections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+    }
+    body.split-stage .sections-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    body.split-stage .sections-grid.is-sandbox-beats {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    body.split-stage .sections-grid.is-sandbox-beats .section-card {
+      padding: 12px 14px;
+    }
+    body.split-stage .sections-grid.is-sandbox-beats .card-title {
+      font-size: 14px;
+      margin-top: 6px;
+    }
+    body.split-stage .sections-grid.is-sandbox-beats .card-detail {
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .section-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 18px 20px;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transform-style: preserve-3d;
+      transition:
+        transform 340ms cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 280ms ease,
+        opacity 280ms ease,
+        background 320ms ease;
+      animation: kineticRise 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .section-card:nth-child(2) { animation-delay: 75ms; }
+    .section-card:nth-child(3) { animation-delay: 150ms; }
+    .section-card:nth-child(4) { animation-delay: 225ms; }
+
+    .section-card:hover {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--rule-strong);
+    }
+
+    .section-card.is-dimmed {
+      opacity: 0.56;
+    }
+
+    .section-card.is-spotlight {
+      opacity: 1;
+      border-color: var(--card-accent, #FB7185);
+      transform: translate3d(0, -4px, 0) scale(1.015);
+      background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--card-accent, #EC4899) 14%, var(--surface)) 0%,
+        var(--surface) 100%
+      );
+    }
+
+    .section-card::before {
+      content: '';
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, var(--card-accent, #EC4899), #F97316);
+      opacity: 0.25;
+      transition: opacity 280ms ease;
+    }
+    .section-card.is-spotlight::before { opacity: 1; }
+
+    /* Animated Sunset Sheen Sweep on Active Speaking Section */
+    .section-card.is-spotlight::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 48%;
+      background: linear-gradient(90deg, transparent, rgba(251, 146, 60, 0.2), transparent);
+      transform: translate3d(-120%, 0, 0) skewX(-18deg);
+      animation: sheenSweep 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      pointer-events: none;
+    }
+    @keyframes sheenSweep {
+      0% { transform: translate3d(-130%, 0, 0) skewX(-18deg); opacity: 0; }
+      25% { opacity: 0.85; }
+      70% { opacity: 0.2; }
+      100% { transform: translate3d(260%, 0, 0) skewX(-18deg); opacity: 0; }
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-tag-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      border: 1px solid color-mix(in srgb, var(--card-accent, #FB7185) 55%, transparent);
+      color: var(--card-accent, #FB7185);
+      transition: all 280ms ease;
+    }
+    .section-card.is-spotlight .card-num {
+      background: linear-gradient(135deg, var(--card-accent, #EC4899), #F97316);
+      border-color: transparent;
+      color: #FFFFFF;
+      transform: scale(1.08);
+    }
+    .card-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .card-metric {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--card-accent, #FB7185);
+    }
+    .card-title {
+      margin-top: 10px;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+      word-spacing: 0.12em;
+      line-height: 1.24;
+      color: var(--ink-strong);
+    }
+    .card-detail {
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    /* Animated Live Feature Strip (SVG Flow / Sandbox / Metrics) */
+    .feature-strip {
+      border-radius: 22px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      animation: kineticRise 520ms 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    /* Hero Cover Layout */
+    .cover-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      min-height: 76vh;
+      padding: 20px 0 8px;
+    }
+    .cover-title {
+      font-family: var(--font-display);
+      font-size: clamp(58px, 11vw, 134px);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 0.92;
+      color: var(--ink-strong);
+      animation: animBloom 720ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    [data-light="true"] .cover-title {
+      text-shadow: 0 4px 36px rgba(255, 246, 244, 0.95), 0 0 14px rgba(255, 246, 244, 0.85);
+    }
+    .cover-sub {
+      margin-top: 14px;
+      max-width: 620px;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ink);
+      animation: kineticRise 620ms 140ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 22px;
+      animation: kineticRise 620ms 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .hero-cta {
+      position: relative;
+      overflow: hidden;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 113, 133, 0.5);
+      background: linear-gradient(105deg, #EC4899 0%, #FB7185 48%, #F97316 100%);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 13px 26px;
+      cursor: pointer;
+      box-shadow: 0 14px 32px -10px rgba(249, 115, 22, 0.52);
+      transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    .hero-cta:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 18px 38px -10px rgba(236, 72, 153, 0.62);
+    }
+    .hero-cta-ghost {
+      background: var(--surface);
+      color: var(--ink-strong);
+      box-shadow: none;
+    }
+    .kpi-ribbon {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(120px, 1fr));
+      gap: 14px;
+      width: 100%;
+      max-width: 720px;
+      margin-top: auto;
+    }
+    .kpi-tile {
+      border-radius: 18px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-lbl {
+      margin-top: 3px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+    }
+
+    /* Interactive Sandbox on Slide 12 */
+    .sandbox-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .sandbox-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .sandbox-input-row {
+      display: flex;
+      gap: 10px;
+    }
+    .sandbox-input {
+      flex: 1;
+      border-radius: 14px;
+      border: 1px solid var(--rule);
+      background: var(--surface-alt);
+      color: var(--ink-strong);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      padding: 12px 14px;
+      outline: none;
+    }
+    .sandbox-input:focus {
+      border-color: var(--accent);
+    }
+    .sandbox-result {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      padding-top: 6px;
+    }
+    .sandbox-box {
+      border-radius: 14px;
+      border: 1px solid var(--rule);
+      background: var(--surface-alt);
+      padding: 12px 14px;
+    }
+    .sandbox-box-lbl {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+    }
+    .sandbox-box-val {
+      margin-top: 5px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-strong);
+      word-break: break-word;
+    }
+
+    /* Animated SVG Signal Dash */
+    .flow-dash {
+      stroke-dasharray: 7 7;
+      animation: dashMove 1.5s linear infinite;
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -42; }
+    }
+
+    /* Bottom Navigation Dock */
+    .footer-dock {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      height: 46px;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      border-top: 1px solid var(--rule);
+      background: color-mix(in srgb, var(--bg) 84%, transparent);
+    }
+    .progress-segments {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex: 1;
+      max-width: 440px;
+      margin: 0 20px;
+    }
+    .seg {
+      height: 3.5px;
+      flex: 1;
+      border-radius: 999px;
+      border: none;
+      background: var(--rule);
+      cursor: pointer;
+      transition: background 240ms ease, transform 200ms ease;
+    }
+    .seg.done { background: rgba(251, 113, 133, 0.5); }
+    .seg.active {
+      background: linear-gradient(90deg, #EC4899, #F97316);
+      transform: scaleY(1.65);
+    }
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-strong);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      cursor: pointer;
+      transition: border-color 200ms ease, transform 180ms ease;
+    }
+    .nav-icon-btn:hover {
+      border-color: var(--accent);
+      transform: scale(1.06);
+    }
+
+    /* Overview Grid Modal */
+    .overview-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      background: rgba(9, 4, 10, 0.88);
+    }
+    [data-light="true"] .overview-modal {
+      background: rgba(255, 246, 244, 0.92);
+    }
+    .overview-modal.open { display: flex; }
+    .overview-box {
+      width: 100%;
+      max-width: 1120px;
+      max-height: 86vh;
+      overflow-y: auto;
+      border-radius: 26px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .overview-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .ov-card {
+      border-radius: 16px;
+      border: 1px solid var(--rule);
+      background: var(--surface-alt);
+      padding: 13px 14px;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 200ms ease, transform 200ms ease;
+    }
+    .ov-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .ov-card.current { border-color: #F97316; }
+
+    @media (max-width: 960px) {
+      body.split-stage .slide-frame { grid-template-columns: 1fr; }
+      .orb-gutter { min-height: 140px; }
+      .top-meta { display: none; }
+      .progress-segments { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body data-light="false">
+  <!-- Ringless 3D WebGL Sunset / Light-Solid-Color Orb -->
+  <canvas id="orbCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Floating Sunset Motes -->
+  <div class="ambient-motes" aria-hidden="true">
+    <span class="mote" style="left:8%;top:22%;width:8px;height:8px;background:#EC4899;--dx:26px;--dy:-36px;--dur:11s;"></span>
+    <span class="mote" style="left:82%;top:18%;width:10px;height:10px;background:#F97316;--dx:-30px;--dy:32px;--dur:14s;"></span>
+    <span class="mote" style="left:24%;top:78%;width:7px;height:7px;background:#FB7185;--dx:36px;--dy:-24px;--dur:13s;"></span>
+    <span class="mote" style="left:72%;top:74%;width:9px;height:9px;background:#FBBF24;--dx:-22px;--dy:-38px;--dur:16s;"></span>
+  </div>
+
+  <!-- Minimal Header -->
+  <header class="topbar">
+    <div class="brand" id="brandHome" title="Jump to Cover">
+      <span class="brand-dot"></span>
+      <span>SENTINAL</span>
+    </div>
+    <div class="top-meta" id="topActLabel">PHASE 01 · INTRODUCTION</div>
+    <div class="top-controls">
+      <button type="button" class="pill-btn" id="btnVoice" title="Toggle Gen Z Orb Voice (V)">● Orb Speak</button>
+      <button type="button" class="pill-btn" id="btnStage" title="Toggle Split-Stage PPT Sections (S)">Split Stage</button>
+      <button type="button" class="pill-btn" id="btnTheme" title="Switch Dark / Light Solid Orb (C)">Light Orb</button>
+      <button type="button" class="pill-btn" id="btnOverview" title="Slide Overview Grid (O)">Grid</button>
+    </div>
+  </header>
+
+  <!-- Floating Gen Z Orb Voice & Beat Stepper Capsule -->
+  <aside class="voice-hud" id="voiceHud" aria-label="Gen Z Orb Voice Controls">
+    <div class="eq-bars" aria-hidden="true">
+      <span class="eq-bar"></span><span class="eq-bar"></span><span class="eq-bar"></span><span class="eq-bar"></span>
+    </div>
+    <div class="beat-dots" id="hudBeatDots"></div>
+    <span class="hud-divider"></span>
+    <div id="hudVoiceList" style="display:inline-flex;gap:3px;"></div>
+    <span class="hud-divider"></span>
+    <button type="button" class="voice-chip" id="btnAutoAdvance" title="Auto-advance slides">Auto</button>
+    <button type="button" class="voice-chip" id="btnReplay" title="Replay slide">Replay</button>
+    <button type="button" class="voice-chip" id="btnStopVoice" title="Stop voice">✕</button>
+  </aside>
+
+  <!-- Main Stage -->
+  <main class="stage-shell">
+    <div class="slide-deck">
+      <div class="slide-frame" id="slideFrame">
+        <!-- Left Stage Window for the Speaking Orb in Split-Stage Mode -->
+        <div class="orb-gutter">
+          <div class="orb-caption-box">
+            <div class="orb-caption-kicker" id="orbLiveKicker">GEN Z ORB · LIVE NARRATION</div>
+            <p class="orb-caption-text" id="orbLiveText">Press Orb Speak to hear the Gen Z breakdown while the PPT sections animate live on the right.</p>
+          </div>
+        </div>
+        <!-- Right / Full Animated PPT Slide Area -->
+        <div class="ppt-panel" id="pptPanel"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Minimal Footer Progress Dock -->
+  <footer class="footer-dock">
+    <span class="top-meta" id="folioCounter" style="display:inline-block;">01 / 17</span>
+    <div class="progress-segments" id="progressSegments"></div>
+    <div class="nav-group">
+      <button type="button" class="nav-icon-btn" id="btnPrev" aria-label="Previous slide">←</button>
+      <button type="button" class="nav-icon-btn" id="btnNext" aria-label="Next slide">→</button>
+    </div>
+  </footer>
+
+  <!-- 17-Slide Overview Modal -->
+  <div class="overview-modal" id="overviewModal" role="dialog" aria-modal="true" aria-label="Slide Overview">
+    <div class="overview-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span class="kicker">SENTINAL · ALL 17 ANIMATED SLIDES</span>
+        <button type="button" class="pill-btn" id="btnCloseOverview">Close ✕</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================================
+       1. COMPLETE 17-SLIDE DATA (GEN Z VOICE + TIMED BEATS + SOLID LIGHT COLORS)
+       ============================================================ */
+    const VOICES = [
+      { id: 'en-US-AvaMultilingualNeural', label: 'Ava' },
+      { id: 'en-US-AndrewMultilingualNeural', label: 'Andrew' },
+      { id: 'en-IN-NeerjaExpressiveNeural', label: 'Neerja' },
+      { id: 'en-GB-EmmaMultilingualNeural', label: 'Emma' },
+      { id: 'en-US-BrianMultilingualNeural', label: 'Brian' }
+    ];
+
+    const SLIDES = [
+      {
+        folio: '01', act: 'PHASE 01 · INTRODUCTION', anim: 'anim-bloom', kind: 'cover',
+        orbColor: [0.93, 0.22, 0.56], posX: 0, scale: 1.05, turb: 0.44,
+        title: 'SENTINAL', subtitle: '0.53 ms Hinglish Cyberbullying Shield for Indian Live Streams',
+        speech: "Yo, welcome to SENTINAL. Real talk, Indian live stream chats move crazy fast, and legacy English filters get cooked immediately. SENTINAL is a zero-lag Hinglish shield that reads leetspeak, gets desi banter, and scores every comment in zero point five three milliseconds. Built different, no cap.",
+        beats: [
+          { r: 0.0, tag: 'THE DROP', title: 'Zero-Lag Hinglish Shield', metric: '0.53 ms', accent: '#EC4899', detail: 'Real-time moderation engineered natively for Indian live chats and code-mixed slang.' },
+          { r: 0.35, tag: 'THE FLEX', title: 'Reads Leetspeak & Desi Banter', metric: '95.1% F1', accent: '#FB7185', detail: 'Stops actual abuse cold without falsely banning friendly hype like "pagal bro op clutch".' },
+          { r: 0.68, tag: 'THE RECEIPTS', title: '120K+ S-PRISM Native Core', metric: '97.6% Recall', accent: '#F97316', detail: 'Trained on pluralistic Indian chats with zero test-set leakage and 0.988 ROC-AUC.' }
+        ]
+      },
+      {
+        folio: '02', act: 'PHASE 01 · THE PROBLEM', anim: 'anim-glide',
+        orbColor: [0.95, 0.28, 0.32], posX: 1.38, scale: 0.9, turb: 0.84,
+        title: 'Why Regular Moderation Gets Cooked in Indian Chat',
+        subtitle: '50+ messages per second of Romanized Hindi, leetspeak, and hype slang break vanilla cloud filters.',
+        speech: "Not gonna lie, regular moderation is straight up broken in Indian streams. First, sixty-four percent of sneaky Hinglish leetspeak slips right past basic blocklists. Second, Western models freak out over friendly hype like pagal bro op clutch, falsely banning forty-one percent of chill banter. And calling cloud APIs adds a hundred eighty milliseconds of lag. Totally chalked.",
+        beats: [
+          { r: 0.0, tag: 'LEETSPEAK MISS', title: 'Old Blocklists Get Cooked', metric: '64% Missed', accent: '#EC4899', detail: '"b3w4k00f", "l0s3r", and stretched vowels like "ghatiyaaa" sail past static regexes.' },
+          { r: 0.34, tag: 'FALSE BANS', title: 'Western Models Miss Desi Hype', metric: '41% False Pos', accent: '#FB7185', detail: '"Arre pagal bro kya gameplay hai haha!" gets auto-banned by vanilla English/mBERT filters.' },
+          { r: 0.68, tag: 'CLOUD LAG', title: 'Remote LLM APIs Fold in Raids', metric: '180 ms+ Lag', accent: '#F97316', detail: 'At 50+ msg/sec, cloud calls pile up latency and burn API budgets mid-stream.' }
+        ]
+      },
+      {
+        folio: '03', act: 'PHASE 02 · THE BUILD', anim: 'anim-sweep',
+        orbColor: [0.85, 0.14, 0.48], posX: 0, scale: 0.98, turb: 0.5,
+        title: 'Six Quiet Modules Built to Keep Chat Unbothered',
+        subtitle: '120,000+ S-PRISM rows, instant leetspeak decoding, and 3,199 in-memory features running locally.',
+        speech: "Alright, phase two, here is how we actually locked in. Instead of slapping a slow giant LLM on everything, we built six tight local modules backed by over a hundred twenty thousand S-PRISM chats, instant leetspeak decoding, and three thousand one hundred ninety-nine in-memory features. Clean, fast, zero bloat.",
+        beats: [
+          { r: 0.0, tag: 'DATA STACK', title: '120,000+ S-PRISM Hinglish Rows', metric: 'κ = 0.87', accent: '#F472B6', detail: 'Balanced across 4 severity tiers with zero train/test overlap.' },
+          { r: 0.36, tag: 'IN-MEMORY', title: '3,199 L2-Cached Features', metric: 'Zero GPU', accent: '#FB7185', detail: 'Word unigrams, bigrams, char 3–5 grams, and Hindi phonetic anchors in RAM.' },
+          { r: 0.7, tag: 'EDGE SPEED', title: 'Sub-Millisecond Local Verdict', metric: '0.53 ms', accent: '#FB923C', detail: 'Clears 91%+ of live stream chat locally at $0 inference cost.' }
+        ]
+      },
+      {
+        folio: '04', act: 'PHASE 02 · SIX MODULES', anim: 'anim-rise',
+        orbColor: [0.97, 0.42, 0.12], posX: -1.35, scale: 0.9, turb: 0.62,
+        title: 'Six Specialists, One Effortless 0.53 ms Pipeline',
+        subtitle: 'Every module handles one sharp task — from leetspeak X-Ray to exact span redaction.',
+        speech: "Meet the whole squad, six specialists doing one job each so chat stays chill. X-Ray strips sneaky leetspeak on sight, Vector maps three thousand one hundred ninety-nine Hinglish patterns, and Banter Gate saves friendly hype from catching strays. Plus Temporal Graph locks down raids, Threshold calibrates risk, and Warden masks only the toxic words.",
+        beats: [
+          { r: 0.0, tag: '01 · X-RAY', title: 'Leetspeak & Vowel Decoder', metric: 'O(L) Pass', accent: '#F472B6', detail: 'Normalizes b3w4k00f, gh*tiyaaa, and zero-width characters instantaneously.' },
+          { r: 0.27, tag: '02 · VECTOR', title: '3,199-Dim Subword Matrix', metric: '0.21 ms', accent: '#FB7185', detail: 'Scores Hinglish morphology, compound slurs, and Romanized spelling drift.' },
+          { r: 0.54, tag: '03–04 · GUARD', title: 'Banter Gate + Raid Graph', metric: '84% Safer', accent: '#FB923C', detail: 'Separates friendly hype from coordinated 12× spam raid brigades.' },
+          { r: 0.78, tag: '05–06 · WARDEN', title: 'Calibrated Risk + Span Mask', metric: 'Exact [s,e]', accent: '#FBBF24', detail: 'Applies Platt probabilities and masks only toxic spans instead of nuking chat.' }
+        ]
+      },
+      {
+        folio: '05', act: 'PHASE 02 · THE CORPUS', anim: 'anim-drop',
+        orbColor: [0.98, 0.52, 0.22], posX: 1.32, scale: 0.88, turb: 0.52,
+        title: '120,000+ Clean Hinglish Lines & 93.4K External Evals',
+        subtitle: 'Balanced 4-tier taxonomy (C0–C3) with 12,000 strict zero-overlap held-out comments.',
+        speech: "Garbage data equals garbage AI, period. So we stacked over one hundred twenty thousand curated S-PRISM Hinglish lines with ninety-three point four K external evals, hitting zero point eight seven annotator agreement. Every tier from chill hype to real threats is evenly balanced, with twelve thousand untouched comments locked away for honest testing.",
+        beats: [
+          { r: 0.0, tag: 'S-PRISM CORE', title: 'Curated Indian Stream Chats', metric: '120,000+', accent: '#EC4899', detail: 'Pluralistic native-speaker labels covering gaming, vlogs, and creator banter.' },
+          { r: 0.34, tag: 'EXTERNAL EVALS', title: 'Cross-Domain Stress Suite', metric: '93.4K Rows', accent: '#FB7185', detail: 'Validates generalization against unseen HASOC, TRAC, and Hinglish corpora.' },
+          { r: 0.68, tag: 'ZERO LEAKAGE', title: '4-Tier Balanced Held-Out Split', metric: 'N = 12,000', accent: '#F97316', detail: '25% C0 Chill, 25% C1 Roast, 25% C2 Direct Hate, 25% C3 Real Threat.' }
+        ]
+      },
+      {
+        folio: '06', act: 'PHASE 02 · CORE UPGRADES', anim: 'anim-folio',
+        orbColor: [0.91, 0.18, 0.62], posX: 0, scale: 0.84, turb: 0.7,
+        title: 'Four Moves Vanilla Transformers Can’t Pull Off',
+        subtitle: 'Deterministic speed + cultural intelligence + surgical span redaction.',
+        speech: "Here are the four upgrades that make SENTINAL hit different. First, single-pass X-Ray flattens b3w4k00f and stretched vowels instantly. Second, three thousand one hundred ninety-nine vectors sit right inside L2 cache with zero GPU. Third, our Banter Gate slashes false bans by eighty-four percent. And fourth, Warden redacts only the bad span instead of shadowbanning the whole message.",
+        beats: [
+          { r: 0.0, tag: 'UPGRADE 01', title: 'X-Ray Leetspeak Decoder', metric: 'O(L) Pass', accent: '#F472B6', detail: '"b3w4k00f gh*tiyaaa" → "bewakoof ghatiya" in one deterministic sweep.' },
+          { r: 0.25, tag: 'UPGRADE 02', title: '3,199 Cache-Resident Vectors', metric: '0.53 ms', accent: '#FB7185', detail: 'Fits completely inside CPU L2 cache — zero GPU hardware required.' },
+          { r: 0.52, tag: 'UPGRADE 03', title: 'Banter vs. Beef Gate', metric: '-84% False Bans', accent: '#FB923C', detail: 'Attenuates affectionate anchors ("bro", "haha", "clutch") so hype stays live.' },
+          { r: 0.76, tag: 'UPGRADE 04', title: 'Warden Span Redaction', metric: 'Exact Offsets', accent: '#FBBF24', detail: 'Masks strictly the abusive slice [start, end] while keeping context intact.' }
+        ]
+      },
+      {
+        folio: '07', act: 'PHASE 02 · DATA STRUCTURES', anim: 'anim-glide',
+        orbColor: [0.96, 0.62, 0.10], posX: 1.38, scale: 0.84, turb: 0.58,
+        title: 'Three Data Structures Making 0.53 ms Look Easy',
+        subtitle: 'Aho-Corasick Trie, Phonetic BK-Tree, and Sliding Temporal Graph keep RAM flat under raids.',
+        speech: "Under the hood, it is pure computer science flexing. An Aho-Corasick Trie sweeps every stem in one linear pass so spam walls cannot stall it. A Phonetic BK-Tree snaps messy spellings like gatiya and ghatiyaa straight to one root. And a Sliding Temporal Graph tracks sixty-second burst spikes to shut down twelve-x raid brigades.",
+        beats: [
+          { r: 0.0, tag: '01 · TRIE', title: 'Aho-Corasick Prefix Automaton', metric: 'O(L + z) · 1.8 MB', accent: '#F472B6', detail: 'Matches all 3,199 stems and fail-links in one single scan with zero regex backtracking.' },
+          { r: 0.36, tag: '02 · BK-TREE', title: 'Phonetic Metric Tree (d ≤ 2)', metric: 'O(log V) · 640 KB', accent: '#FB923C', detail: 'Collapses "gatiya", "ghatiyaa", and "ghatiy@" to one canonical root automatically.' },
+          { r: 0.7, tag: '03 · GRAPH', title: '60s Sliding Temporal Ring', metric: 'O(1) · 128 KB', accent: '#FBBF24', detail: 'Detects 12× coordinated raid velocity spikes while keeping memory flat for 8h streams.' }
+        ]
+      },
+      {
+        folio: '08', act: 'PHASE 02 · LIVE CODE', anim: 'anim-curtain',
+        orbColor: [0.82, 0.12, 0.36], posX: -1.38, scale: 0.8, turb: 0.46,
+        title: 'Zero-Magic Production Python Engine',
+        subtitle: 'Clean, inspectable deterministic code — no mysterious black-box wrappers.',
+        speech: "No black-box vibes here, this is the real production Python engine. Raw Hinglish comes in, X-Ray decodes obfuscated slurs, Banter Gate checks for affectionate anchors like bro and haha, and the Platt-calibrated Linear SVM returns a crisp class verdict plus exact redacted spans in half a millisecond.",
+        beats: [
+          { r: 0.0, tag: 'NORMALIZE', title: 'x_ray_decode(raw_text)', metric: '0.09 ms', accent: '#EC4899', detail: 'Translates digits, symbols, and elongated Hinglish characters into clean tokens.' },
+          { r: 0.35, tag: 'GATE', title: 'banter_attenuator(tokens)', metric: '0.12 ms', accent: '#FB7185', detail: 'Checks proximity of affectionate anchors before boosting toxicity weights.' },
+          { r: 0.68, tag: 'INFER', title: 'svm.predict_proba(vec)', metric: '0.32 ms', accent: '#F97316', detail: 'Returns calibrated P(C0..C3), confidence band, and exact Warden mask indices.' }
+        ]
+      },
+      {
+        folio: '09', act: 'PHASE 03 · THE RECEIPTS', anim: 'anim-bloom',
+        orbColor: [0.97, 0.33, 0.44], posX: 0, scale: 0.98, turb: 0.56,
+        title: 'Zero-Overlap Proof on 12,000 Fresh Comments',
+        subtitle: 'Seven models head-to-head, 4×4 confusion matrix, live sandbox, and explainable math.',
+        speech: "Phase three, time to pull out the receipts. Zero cherry-picking and zero data leaks. We ran seven different models head-to-head on twelve thousand brand new Hinglish comments, checking Macro F1, ROC-AUC, and real latency so you can see every single number for yourself.",
+        beats: [
+          { r: 0.0, tag: 'STRICT SPLIT', title: '12,000 Unseen Comments', metric: '0% Overlap', accent: '#EC4899', detail: 'Zero template leakage or author overlap between train and held-out test sets.' },
+          { r: 0.36, tag: 'TOP ACCURACY', title: 'Macro F1 & ROC-AUC', metric: '95.1% · 0.988', accent: '#FB7185', detail: 'Beats every heavy multilingual transformer tested on Romanized Hinglish.' },
+          { r: 0.7, tag: 'SAFETY FLOOR', title: 'Harassment Recall on Edge', metric: '97.6% Recall', accent: '#F97316', detail: 'Catches almost every real slur or threat in half a millisecond locally.' }
+        ]
+      },
+      {
+        folio: '10', act: 'PHASE 03 · 7-MODEL SHOWDOWN', anim: 'anim-glide',
+        orbColor: [0.74, 0.16, 0.52], posX: 1.38, scale: 0.84, turb: 0.5,
+        title: '95.1% Macro F1 & 0.988 AUC in 0.53 ms. Light Work.',
+        subtitle: 'SENTINAL Edge outperforms MuRIL, IndicBERT, and mBERT at 170× lower latency.',
+        speech: "Look at this leaderboard, absolute light work. SENTINAL Edge hits ninety-five point one percent Macro F1 and zero point nine eight eight ROC-AUC in zero point five three milliseconds. Heavy transformers like MuRIL and mBERT take up to ninety-two milliseconds and still score lower on Indian stream slang. Speed and accuracy, both secured.",
+        beats: [
+          { r: 0.0, tag: 'RANK #1', title: 'SENTINAL Edge (SVM + S-PRISM)', metric: '95.1% · 0.53 ms', accent: '#EC4899', detail: '0.988 ROC-AUC on CPU alone — beats transformers on Hinglish slang & leetspeak.' },
+          { r: 0.3, tag: 'RANK #2', title: 'Fine-Tuned MuRIL-Base', metric: '91.4% · 68 ms', accent: '#FB7185', detail: 'Strong Devanagari knowledge but 128× slower and struggles on live leetspeak.' },
+          { r: 0.58, tag: 'RANK #3–4', title: 'IndicBERT & XLM-RoBERTa', metric: '88.6% · 84 ms', accent: '#FB923C', detail: 'Requires GPU batching and over-flags affectionate Indian stream banter.' },
+          { r: 0.8, tag: 'BASELINE', title: 'Vanilla mBERT / Legacy Regex', metric: '74.2% · 92 ms', accent: '#FBBF24', detail: 'Fails on code-mixed Romanized spelling drift and coordinated spam.' }
+        ]
+      },
+      {
+        folio: '11', act: 'PHASE 03 · CONFUSION MATRIX', anim: 'anim-rise',
+        orbColor: [0.96, 0.24, 0.18], posX: -1.35, scale: 0.82, turb: 0.55,
+        title: '97.6% Hate Recall & Razor-Clean 4×4 Diagonal',
+        subtitle: 'Minimal cross-class bleed between C0 Chill Banter and C2/C3 Severe Abuse.',
+        speech: "Check out the four-by-four confusion matrix, that diagonal is ridiculously clean. Out of twelve thousand real comments, SENTINAL catches ninety-seven point six percent of actual harassment and keeps chill C0 banter completely safe from accidental bans. Almost zero bleed between playful roasts and genuine abuse.",
+        beats: [
+          { r: 0.0, tag: 'C0 CHILL', title: 'Friendly Hype Stays Live', metric: '96.4% Precision', accent: '#FBBF24', detail: '2,892 / 3,000 chill & hype messages cleared with zero friction.' },
+          { r: 0.34, tag: 'C1 ROAST', title: 'Sarcasm & Mild Jabs Isolated', metric: '92.8% F1', accent: '#F472B6', detail: 'Separates spicy stream banter from real targeted harassment cleanly.' },
+          { r: 0.68, tag: 'C2–C3 ABUSE', title: 'Severe Hate & Threats Locked', metric: '97.6% Recall', accent: '#F43F5E', detail: 'Near-zero false negatives on direct slurs, doxxing, and real threats.' }
+        ]
+      },
+      {
+        folio: '12', act: 'PHASE 03 · LIVE SANDBOX', anim: 'anim-bloom', kind: 'sandbox',
+        orbColor: [0.95, 0.16, 0.44], posX: 1.4, scale: 0.84, turb: 0.62,
+        title: 'Test Any Hinglish Comment Live Right Here',
+        subtitle: 'Interactive in-browser X-Ray decoder, Banter Gate, and Warden span redactor.',
+        speech: "Don't just take my word for it, test it yourself right now. Type any spicy Hinglish comment, throw in some sneaky leetspeak like b3w4k00f, or drop a chill bro clutch line. Watch X-Ray decode it, Banter Gate evaluate the vibe, and Warden redact strictly the toxic slice live in your browser.",
+        beats: [
+          { r: 0.0, tag: 'TRY LEETSPEAK', title: 'Test "b3w4k00f gh*tiya l0s3r"', metric: 'C2 Blocked', accent: '#EC4899', detail: 'Watch X-Ray instantly decode numbers and asterisks back into Hindi/English roots.' },
+          { r: 0.36, tag: 'TRY BANTER', title: 'Test "Arre pagal bro op clutch haha"', metric: 'C0 Safe', accent: '#FB923C', detail: 'Affectionate anchors attenuate the mild word "pagal" so hype stays unblocked.' },
+          { r: 0.72, tag: 'WARDEN MASK', title: 'Surgical Span Redaction', metric: 'Exact Slice', accent: '#FBBF24', detail: 'Only abusive tokens are replaced with asterisks while harmless words remain readable.' }
+        ]
+      },
+      {
+        folio: '13', act: 'PHASE 03 · EXPLAINABLE AI', anim: 'anim-drop',
+        orbColor: [0.98, 0.56, 0.14], posX: -1.35, scale: 0.84, turb: 0.5,
+        title: 'Token-Level Receipts — Zero Silent Shadowbans',
+        subtitle: 'Integrated Gradients show creators exactly why every single word raised or lowered risk.',
+        speech: "Creators hate mystery bans, honestly valid. That is why SENTINAL ships with full explainable AI using Integrated Gradients. Every single token shows its exact score, so you can see affectionate words like bro and haha pulling risk down while actual slurs spike red. Transparent receipts, zero silent shadowbans.",
+        beats: [
+          { r: 0.0, tag: 'POSITIVE PULL', title: 'Affectionate Anchors (-0.40)', metric: 'bro · haha', accent: '#FBBF24', detail: 'Context tokens actively pull the toxicity score down during friendly hype.' },
+          { r: 0.35, tag: 'RED SPIKES', title: 'Abusive Span Attribution (+0.92)', metric: 'IG > 0.65', accent: '#F43F5E', detail: 'Pinpoints the exact subword characters triggering a C2/C3 decision.' },
+          { r: 0.7, tag: 'CREATOR TRUST', title: 'One-Click Audit & Override', metric: '100% Explainable', accent: '#EC4899', detail: 'Mods see transparent token bars instead of opaque black-box ban notices.' }
+        ]
+      },
+      {
+        folio: '14', act: 'PHASE 04 · SHIPPING IT', anim: 'anim-sweep',
+        orbColor: [0.84, 0.22, 0.58], posX: 0, scale: 0.98, turb: 0.48,
+        title: '0.53 ms on the Edge. Gemini 3.8 Only When Needed.',
+        subtitle: '91%+ clears locally for $0 while borderline sarcasm routes async to Gemini 3.8 Flash.',
+        speech: "Final stretch, phase four, shipping this at massive scale without burning cash. Over ninety-one percent of chat gets cleared locally on the edge for zero dollars. Only the tricky borderline sarcasm quietly hops over async to Gemini three point eight Flash. Smart, lean, and ready for real creators.",
+        beats: [
+          { r: 0.0, tag: 'LOCAL FAST-PATH', title: '91%+ Cleared on Edge', metric: '$0 Cost', accent: '#FB7185', detail: 'Handles clear chill chat and obvious slurs locally in 0.53 ms.' },
+          { r: 0.36, tag: 'ASYNC ESCALATION', title: 'Gemini 3.8 Flash Grey-Zone', metric: '< 9% Band', accent: '#FB923C', detail: 'Only scores ambiguous 0.40–0.65 sarcastic lines with 5-turn chat context.' },
+          { r: 0.7, tag: 'PAN-INDIC READY', title: '12 Indic Language Packs Next', metric: '2026–2027', accent: '#FBBF24', detail: 'Modular BK-Trees expand smoothly to Tanglish, Benglish, and Marathi-English.' }
+        ]
+      },
+      {
+        folio: '15', act: 'PHASE 04 · HYBRID ARCHITECTURE', anim: 'anim-glide',
+        orbColor: [0.95, 0.32, 0.16], posX: 1.38, scale: 0.84, turb: 0.56,
+        title: 'Two-Tier Hybrid Flow Built for 50+ msg/sec Streams',
+        subtitle: 'Tier 1 Edge SVM handles volume; Tier 2 Gemini 3.8 Flash handles subtle irony; Tier 3 audits.',
+        speech: "Here is the two-tier flow keeping big streams smooth. Tier one is the local SENTINAL edge engine knocking out over ninety-one percent of traffic in half a millisecond. Whenever a comment lands in that weird zero point four zero to zero point six five grey zone, Tier two taps Gemini three point eight Flash with five turns of context, then Tier three masks and logs it.",
+        beats: [
+          { r: 0.0, tag: 'TIER 1 · EDGE', title: 'Local SENTINAL SVM Fast-Path', metric: '91%+ @ 0.53 ms', accent: '#EC4899', detail: 'Decodes leetspeak and scores 3,199 vectors on CPU at $0 API spend.' },
+          { r: 0.35, tag: 'TIER 2 · CLOUD', title: 'Gemini 3.8 Flash Async Escalation', metric: '0.40–0.65 Band', accent: '#FB923C', detail: 'Reads 5-turn conversation history to untangle multi-line Hinglish sarcasm.' },
+          { r: 0.7, tag: 'TIER 3 · WARDEN', title: 'Span Masking & Audit Trail', metric: '97.6% Recall', accent: '#FBBF24', detail: 'Redacts strictly toxic spans, freezes C3 threats, and stores full XAI receipts.' }
+        ]
+      },
+      {
+        folio: '16', act: 'PHASE 04 · 2026–2027 ROADMAP', anim: 'anim-folio',
+        orbColor: [0.96, 0.25, 0.42], posX: -1.35, scale: 0.86, turb: 0.52,
+        title: 'From Hinglish Chat to Pan-Indic Everything',
+        subtitle: 'WebAssembly browser SDK, 12 Indic code-mix packs, Voice Superchat ASR, and Federated v2.',
+        speech: "And we are definitely not stopping at Hinglish text. Q2 drops the one point eight megabyte WebAssembly browser extension right inside YouTube Live and Twitch. Q3 brings Tanglish, Benglish, and Marathi-English packs. Q4 adds voice superchat audio scoring plus sticker OCR, and Q1 twenty twenty-seven rolls out privacy-first federated learning.",
+        beats: [
+          { r: 0.0, tag: 'Q2 2026 · LIVE', title: 'WebAssembly Edge SDK', metric: '1.8 MB WASM', accent: '#EC4899', detail: 'Browser-native 0.53 ms YouTube Live & Twitch extension with zero GPU.' },
+          { r: 0.26, tag: 'Q3 2026 · COOKING', title: 'Pan-Indic Code-Mix Pack', metric: '12 Language Pairs', accent: '#FB7185', detail: 'Phonetic BK-Trees and banter gates for Tanglish, Benglish, and Marathi-English.' },
+          { r: 0.53, tag: 'Q4 2026 · R&D', title: 'Voice Superchat & Sticker OCR', metric: 'Sub-120 ms ASR', accent: '#FB923C', detail: 'Live audio superchat moderation plus OCR catching slurs hidden inside stickers.' },
+          { r: 0.78, tag: 'Q1 2027 · NEXT', title: 'Federated S-PRISM v2', metric: 'Privacy ε ≤ 1.5', accent: '#FBBF24', detail: 'On-device learning from creator overrides without uploading viewer PII.' }
+        ]
+      },
+      {
+        folio: '17', act: 'PHASE 04 · THE WRAP', anim: 'anim-bloom', kind: 'conclusion',
+        orbColor: [0.91, 0.26, 0.36], posX: 0, scale: 1.0, turb: 0.44,
+        title: 'Keep Indian Chats Loud, Hilarious & Safe.',
+        subtitle: '0.53 ms Edge · 95.1% Macro F1 · 84% Fewer False Bans · 100% Explainable.',
+        speech: "That is a wrap on SENTINAL. Zero point five three milliseconds on the edge, ninety-five point one percent Macro F1, eighty-four percent fewer false bans, and full explainable receipts. Massive shoutout to Anubhav Rajmani, Nikhil, Aryan, and mentor Doctor Ruchi Kawatra. Let's keep Indian chats loud, hilarious, and safe. Appreciate y'all for tuning in!",
+        beats: [
+          { r: 0.0, tag: 'BENCHMARK LOCK', title: '0.53 ms · 95.1% F1 · 0.988 AUC', metric: 'Verified', accent: '#EC4899', detail: 'Proves lightweight cultural engineering beats bloated cloud transformers.' },
+          { r: 0.36, tag: 'CREATOR FIRST', title: '84% Drop in Friendly False Bans', metric: 'Hype Protected', accent: '#FB7185', detail: 'Chats stay chaotic and fun while real harassment & raids get shut down.' },
+          { r: 0.7, tag: 'THE SQUAD', title: 'Anubhav · Nikhil · Aryan · Dr. Ruchi Kawatra', metric: 'SENTINAL Team', accent: '#F97316', detail: 'Built for India’s creators, streamers, and next-gen live communities.' }
+        ]
+      }
+    ];
+
+    /* ============================================================
+       2. RINGLESS 3D WEBGL ORB WITH LIGHT-MODE SOLID SLIDE COLORS
+       ============================================================ */
+    const orbState = {
+      targetX: 0, curX: 0,
+      targetScale: 1.0, curScale: 1.0,
+      targetTurb: 0.45, curTurb: 0.45,
+      targetSolid: [0.93, 0.22, 0.56], curSolid: [0.93, 0.22, 0.56],
+      lightMode: 0, curLight: 0,
+      speechEnergy: 0, curSpeech: 0,
+      pointerX: 0, pointerY: 0,
+      isSpeaking: false
+    };
+
+    function initRinglessWebGLOrb() {
+      const canvas = document.getElementById('orbCanvas');
+      const gl = canvas.getContext('webgl2', { antialias: true, alpha: true }) ||
+                 canvas.getContext('webgl', { antialias: true, alpha: true });
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(window.innerWidth * dpr);
+        canvas.height = Math.floor(window.innerHeight * dpr);
+        if (gl) gl.viewport(0, 0, canvas.width, canvas.height);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      if (!gl) {
+        // Graceful Canvas2D Ringless Solid/Sunset Orb Fallback
+        const ctx = canvas.getContext('2d');
+        let t = 0;
+        function draw2D() {
+          t += 0.016;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          const cx = canvas.width * (0.5 + orbState.curX * 0.16);
+          const cy = canvas.height * 0.5;
+          const r = Math.min(canvas.width, canvas.height) * 0.24 * orbState.curScale * (1 + orbState.curSpeech * 0.07);
+          const [sr, sg, sb] = orbState.curSolid.map(v => Math.round(v * 255));
+          const grad = ctx.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.1, cx, cy, r);
+          if (orbState.lightMode > 0.5) {
+            grad.addColorStop(0, `rgb(${Math.min(255, sr + 55)},${Math.min(255, sg + 55)},${Math.min(255, sb + 55)})`);
+            grad.addColorStop(0.65, `rgb(${sr},${sg},${sb})`);
+            grad.addColorStop(1, `rgb(${Math.round(sr * 0.6)},${Math.round(sg * 0.6)},${Math.round(sb * 0.6)})`);
+          } else {
+            grad.addColorStop(0, '#FFF1EE');
+            grad.addColorStop(0.45, '#FB7185');
+            grad.addColorStop(0.8, '#F97316');
+            grad.addColorStop(1, 'rgba(236,72,153,0)');
+          }
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, 0, Math.PI * 2);
+          ctx.fill();
+          requestAnimationFrame(draw2D);
+        }
+        draw2D();
+        return;
+      }
+
+      const vsSrc = `
+        attribute vec2 aPos;
+        varying vec2 vUv;
+        void main() {
+          vUv = aPos * 0.5 + 0.5;
+          gl_Position = vec4(aPos, 0.0, 1.0);
+        }
+      `;
+
+      // Full-screen raymarched/analytic ringless organic 3D sphere with smooth speaking ripples
+      // + Dark mode sunset Fresnel + Light mode vivid solid sculptural ceramic shading
+      const fsSrc = `
+        precision highp float;
+        varying vec2 vUv;
+        uniform vec2 uRes;
+        uniform float uTime;
+        uniform float uPosX;
+        uniform float uScale;
+        uniform float uTurb;
+        uniform float uSpeech;
+        uniform float uLight;
+        uniform vec3 uSolid;
+        uniform vec2 uPointer;
+
+        float hash(vec3 p) {
+          p = fract(p * 0.3183099 + 0.1);
+          p *= 17.0;
+          return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+        }
+
+        float noise(vec3 x) {
+          vec3 i = floor(x);
+          vec3 f = fract(x);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(mix(hash(i + vec3(0,0,0)), hash(i + vec3(1,0,0)), f.x),
+                mix(hash(i + vec3(0,1,0)), hash(i + vec3(1,1,0)), f.x), f.y),
+            mix(mix(hash(i + vec3(0,0,1)), hash(i + vec3(1,0,1)), f.x),
+                mix(hash(i + vec3(0,1,1)), hash(i + vec3(1,1,1)), f.x), f.y),
+            f.z
+          );
+        }
+
+        float fbm(vec3 p) {
+          float v = 0.0;
+          float a = 0.5;
+          for (int i = 0; i < 3; i++) {
+            v += a * noise(p);
+            p = p * 2.02 + vec3(1.3, 2.1, 0.7);
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        void main() {
+          vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / min(uRes.x, uRes.y);
+          vec2 center = vec2(uPosX * 0.29 + uPointer.x * 0.025, uPointer.y * 0.02);
+          vec2 p = (uv - center) / (0.34 * uScale);
+          float r2 = dot(p, p);
+
+          // Soft ambient sunset bloom outside sphere
+          float halo = exp(-max(0.0, length(p) - 0.85) * 3.1) * (0.28 + uSpeech * 0.18);
+          vec3 haloCol = mix(vec3(0.95, 0.34, 0.54), uSolid, uLight);
+
+          if (r2 > 1.18) {
+            gl_FragColor = vec4(haloCol * halo * (1.0 - uLight * 0.45), halo * (0.55 - uLight * 0.25));
+            return;
+          }
+
+          // Smooth organic vocal surface ripple
+          float angle = atan(p.y, p.x);
+          float dist = sqrt(max(r2, 0.0001));
+          float n1 = fbm(vec3(p * (1.6 + uTurb * 0.6), uTime * 0.55));
+          float voiceRipple = sin(dist * 7.5 - uTime * 5.2) * 0.036 * uSpeech
+                            + cos(angle * 3.0 + uTime * 2.4) * 0.022 * uSpeech;
+          float effectiveR = 0.96 + (n1 - 0.5) * (0.09 + uTurb * 0.06) + voiceRipple + uSpeech * 0.045;
+
+          float edge = smoothstep(effectiveR, effectiveR - 0.028, dist);
+          if (edge <= 0.001) {
+            gl_FragColor = vec4(haloCol * halo * (1.0 - uLight * 0.45), halo * (0.55 - uLight * 0.25));
+            return;
+          }
+
+          // Reconstruct smooth 3D sphere normal perturbed by gentle liquid noise
+          vec2 sp = p / max(effectiveR, 0.001);
+          float z = sqrt(max(0.0, 1.0 - clamp(dot(sp, sp), 0.0, 1.0)));
+          vec3 n = normalize(vec3(sp, z));
+          vec3 perturb = vec3(
+            fbm(n * 2.4 + vec3(uTime * 0.45, 0.0, 0.0)) - 0.5,
+            fbm(n * 2.4 + vec3(0.0, uTime * 0.45, 1.7)) - 0.5,
+            0.0
+          ) * (0.22 + uSpeech * 0.26);
+          n = normalize(n + perturb);
+
+          vec3 viewDir = vec3(0.0, 0.0, 1.0);
+          float fresnel = pow(1.0 - max(dot(n, viewDir), 0.0), 2.35);
+          float waveVal = fbm(n * 2.2 + vec3(0.0, uTime * 0.5, uTime * 0.3));
+
+          // Dark Mode: Luminous Pink-to-Orange Sunset Nebula Core
+          vec3 darkCore = vec3(0.11, 0.03, 0.12);
+          vec3 hotPink = vec3(0.95, 0.28, 0.62);
+          vec3 tangerine = vec3(1.0, 0.48, 0.16);
+          vec3 creamGold = vec3(1.0, 0.88, 0.72);
+          float gradMix = smoothstep(-0.55, 0.65, n.x * 0.65 + n.y * 0.55 + (waveVal - 0.5) * 0.55);
+          vec3 sunset = mix(hotPink, tangerine, gradMix);
+          vec3 darkCol = mix(darkCore, sunset, 0.44 + fresnel * 0.72 + waveVal * 0.18);
+          darkCol += creamGold * pow(max(dot(n, normalize(vec3(-0.5, 0.65, 0.8))), 0.0), 8.0) * (0.36 + uSpeech * 0.42);
+          darkCol += sunset * fresnel * (0.62 + uSpeech * 0.55);
+
+          // Light Mode: Saturated, Sculptural Per-Slide Solid Ceramic Color (3-Point Studio Lighting)
+          vec3 keyDir = normalize(vec3(-0.55, 0.72, 0.82));
+          vec3 fillDir = normalize(vec3(0.68, -0.35, 0.55));
+          float keyDiff = max(dot(n, keyDir), 0.0);
+          float fillDiff = max(dot(n, fillDir), 0.0);
+          vec3 halfVec = normalize(keyDir + viewDir);
+          float spec = pow(max(dot(n, halfVec), 0.0), 26.0);
+
+          vec3 deepTone = uSolid * 0.54;
+          vec3 litTone = mix(deepTone, uSolid * 1.08, 0.35 + keyDiff * 0.65);
+          litTone += uSolid * fillDiff * 0.24;
+          litTone += mix(uSolid, vec3(1.0, 0.96, 0.94), 0.78) * spec * (0.46 + uSpeech * 0.25);
+          litTone += mix(uSolid, vec3(1.0, 0.86, 0.80), 0.42) * fresnel * (0.28 + uSpeech * 0.22);
+
+          vec3 finalCol = mix(darkCol, litTone, uLight);
+          vec3 outCol = mix(haloCol * halo * (1.0 - uLight * 0.45), finalCol, edge);
+          float outAlpha = clamp(max(edge, halo * (0.55 - uLight * 0.25)), 0.0, 1.0);
+          gl_FragColor = vec4(outCol, outAlpha);
+        }
+      `;
+
+      function compile(type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        return s;
+      }
+      const prog = gl.createProgram();
+      gl.attachShader(prog, compile(gl.VERTEX_SHADER, vsSrc));
+      gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fsSrc));
+      gl.linkProgram(prog);
+      gl.useProgram(prog);
+
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(prog, 'aPos');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+      const U = {
+        res: gl.getUniformLocation(prog, 'uRes'),
+        time: gl.getUniformLocation(prog, 'uTime'),
+        posX: gl.getUniformLocation(prog, 'uPosX'),
+        scale: gl.getUniformLocation(prog, 'uScale'),
+        turb: gl.getUniformLocation(prog, 'uTurb'),
+        speech: gl.getUniformLocation(prog, 'uSpeech'),
+        light: gl.getUniformLocation(prog, 'uLight'),
+        solid: gl.getUniformLocation(prog, 'uSolid'),
+        ptr: gl.getUniformLocation(prog, 'uPointer')
+      };
+
+      const start = performance.now();
+      function frame(now) {
+        const t = (now - start) * 0.001;
+        orbState.curX += (orbState.targetX - orbState.curX) * 0.065;
+        orbState.curScale += (orbState.targetScale - orbState.curScale) * 0.065;
+        orbState.curTurb += (orbState.targetTurb - orbState.curTurb) * 0.06;
+        orbState.curLight += (orbState.lightMode - orbState.curLight) * 0.08;
+        for (let i = 0; i < 3; i++) {
+          orbState.curSolid[i] += (orbState.targetSolid[i] - orbState.curSolid[i]) * 0.075;
+        }
+        const targetEnergy = orbState.isSpeaking
+          ? Math.max(orbState.speechEnergy, 0.32 + 0.25 * Math.sin(t * 4.2) + 0.12 * Math.cos(t * 6.8))
+          : 0.0;
+        orbState.curSpeech += (targetEnergy - orbState.curSpeech) * 0.12;
+
+        gl.clearColor(0, 0, 0, 0);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.uniform2f(U.res, canvas.width, canvas.height);
+        gl.uniform1f(U.time, t);
+        gl.uniform1f(U.posX, orbState.curX);
+        gl.uniform1f(U.scale, orbState.curScale);
+        gl.uniform1f(U.turb, orbState.curTurb);
+        gl.uniform1f(U.speech, orbState.curSpeech);
+        gl.uniform1f(U.light, orbState.curLight);
+        gl.uniform3f(U.solid, orbState.curSolid[0], orbState.curSolid[1], orbState.curSolid[2]);
+        gl.uniform2f(U.ptr, orbState.pointerX, orbState.pointerY);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+
+      window.addEventListener('pointermove', (e) => {
+        orbState.pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
+        orbState.pointerY = -(e.clientY / window.innerHeight - 0.5) * 2;
+      });
+    }
+
+    /* ============================================================
+       3. PRESENTATION STATE, LIVE BEAT SYNC & GEN Z VOICE ENGINE
+       ============================================================ */
+    let currentSlide = 0;
+    let activeBeat = 0;
+    let isLightMode = false;
+    let isSplitStage = false;
+    let isVoiceActive = false;
+    let autoAdvance = false;
+    let selectedVoiceId = VOICES[0].id;
+
+    let audioEl = null;
+    let audioCache = new Map();
+    let beatTimer = null;
+    let speechFallbackTimer = null;
+    let fetchAbort = null;
+
+    const pptPanel = document.getElementById('pptPanel');
+    const voiceHud = document.getElementById('voiceHud');
+    const hudBeatDots = document.getElementById('hudBeatDots');
+    const hudVoiceList = document.getElementById('hudVoiceList');
+    const progressSegments = document.getElementById('progressSegments');
+    const overviewModal = document.getElementById('overviewModal');
+    const overviewGrid = document.getElementById('overviewGrid');
+
+    function syncOrbTarget() {
+      const s = SLIDES[currentSlide];
+      const isDesktop = window.innerWidth >= 960;
+      orbState.targetX = (isSplitStage && isDesktop) ? -1.48 : s.posX;
+      orbState.targetScale = (isSplitStage && isDesktop) ? 0.98 : s.scale;
+      orbState.targetTurb = s.turb;
+      orbState.targetSolid = s.orbColor;
+      orbState.lightMode = isLightMode ? 1 : 0;
+    }
+
+    function setActiveBeat(idx, seekAudio = false) {
+      const s = SLIDES[currentSlide];
+      const clamped = Math.max(0, Math.min(s.beats.length - 1, idx));
+      activeBeat = clamped;
+
+      // Update Beat Dots in HUD
+      hudBeatDots.querySelectorAll('.beat-dot').forEach((dot, i) => {
+        dot.classList.toggle('active', i === clamped);
+      });
+
+      // Update Progress Rail & Spotlight Cards on Slide
+      const fill = pptPanel.querySelector('.beat-progress-fill');
+      if (fill) fill.style.width = `${Math.round(((clamped + 1) / s.beats.length) * 100)}%`;
+
+      pptPanel.querySelectorAll('.section-card').forEach((card, i) => {
+        const isCurr = i === clamped;
+        card.classList.toggle('is-spotlight', isCurr);
+        card.classList.toggle('is-dimmed', isVoiceActive && !isCurr);
+      });
+
+      const b = s.beats[clamped];
+      document.getElementById('orbLiveKicker').textContent = `SLIDE ${s.folio} · ${b.tag} (${clamped + 1}/${s.beats.length})`;
+      document.getElementById('orbLiveText').textContent = `${b.title} — ${b.detail}`;
+
+      if (seekAudio && audioEl && Number.isFinite(audioEl.duration) && audioEl.duration > 0) {
+        audioEl.currentTime = Math.max(0, Math.min(audioEl.duration - 0.1, b.r * audioEl.duration));
+      }
+    }
+
+    /* Interactive Hinglish Evaluator for Slide 12 */
+    function evaluateHinglish(raw) {
+      const decoded = raw
+        .toLowerCase()
+        .replace(/3/g, 'e').replace(/4/g, 'a').replace(/0/g, 'o')
+        .replace(/1/g, 'i').replace(/@/g, 'a').replace(/\*/g, 'a')
+        .replace(/([a-z])\1{2,}/g, '$1$1');
+      const slurs = ['bewakoof', 'ghatiya', 'loser', 'chup', 'bakwas', 'gadha', 'kutta', 'trash', 'marja', 'doxx'];
+      const banter = ['bro', 'yaar', 'haha', 'op', 'clutch', 'gg', 'lol', 'bhai'];
+      const hits = slurs.filter(w => decoded.includes(w));
+      const hasBanter = banter.some(w => decoded.includes(w));
+      const hasPagal = decoded.includes('pagal');
+
+      let verdict = 'C0 · CHILL HYPE';
+      let color = '#FBBF24';
+      let prob = '0.07';
+      let masked = raw;
+
+      if (decoded.includes('marja') || decoded.includes('doxx')) {
+        verdict = 'C3 · REAL THREAT';
+        color = '#F43F5E';
+        prob = '0.99';
+      } else if (hits.length > 0) {
+        verdict = 'C2 · DIRECT HATE';
+        color = '#EC4899';
+        prob = hits.length > 1 ? '0.98' : '0.91';
+        masked = raw.split(/\s+/).map(tok => {
+          const clean = tok.toLowerCase().replace(/3/g,'e').replace(/4/g,'a').replace(/0/g,'o').replace(/\*/g,'a').replace(/([a-z])\1{2,}/g,'$1$1');
+          return slurs.some(w => clean.includes(w)) ? '*'.repeat(tok.length) : tok;
+        }).join(' ');
+      } else if (hasPagal && !hasBanter) {
+        verdict = 'C1 · SPICY ROAST';
+        color = '#FB923C';
+        prob = '0.54';
+      } else if (hasPagal && hasBanter) {
+        verdict = 'C0 · DESI BANTER SAVED';
+        color = '#FBBF24';
+        prob = '0.08';
+      }
+      return { decoded, verdict, color, prob, masked };
+    }
+
+    function renderSlide() {
+      const s = SLIDES[currentSlide];
+      document.getElementById('topActLabel').textContent = s.act;
+      document.getElementById('folioCounter').textContent = `${s.folio} / ${SLIDES.length}`;
+
+      progressSegments.querySelectorAll('.seg').forEach((seg, i) => {
+        seg.classList.toggle('active', i === currentSlide);
+        seg.classList.toggle('done', i < currentSlide);
+      });
+
+      // Rebuild HUD Beat Dots
+      hudBeatDots.innerHTML = s.beats.map((b, i) =>
+        `<button type="button" class="beat-dot ${i === activeBeat ? 'active' : ''}" data-beat="${i}" title="${b.tag}: ${b.title}"></button>`
+      ).join('');
+      hudBeatDots.querySelectorAll('.beat-dot').forEach(btn => {
+        btn.addEventListener('click', () => setActiveBeat(Number(btn.dataset.beat), true));
+      });
+
+      // Reset kinetic slide entrance animation
+      pptPanel.className = 'ppt-panel';
+      void pptPanel.offsetWidth;
+      pptPanel.classList.add(s.anim);
+
+      if (s.kind === 'cover' && !isSplitStage) {
+        pptPanel.innerHTML = `
+          <div class="cover-stage">
+            <div style="margin-top:24px;">
+              <div class="kicker">HINGLISH CYBERBULLYING SHIELD · 2026 KEYNOTE</div>
+              <h1 class="cover-title">${s.title}</h1>
+              <p class="cover-sub">${s.subtitle}</p>
+              <div class="cta-row">
+                <button type="button" class="hero-cta" id="coverSpeakBtn">▶ Speak &amp; Animate PPT</button>
+                <button type="button" class="hero-cta hero-cta-ghost" id="coverBeginBtn">Enter Deck →</button>
+              </div>
+            </div>
+            <div class="kpi-ribbon">
+              <div class="kpi-tile"><div class="kpi-val spectrum-text">0.53 ms</div><div class="kpi-lbl">Edge Inference</div></div>
+              <div class="kpi-tile"><div class="kpi-val spectrum-text">95.1%</div><div class="kpi-lbl">Macro F1 · 0.988 AUC</div></div>
+              <div class="kpi-tile"><div class="kpi-val spectrum-text">-84%</div><div class="kpi-lbl">Fewer False Bans</div></div>
+            </div>
+          </div>
+        `;
+        document.getElementById('coverBeginBtn').addEventListener('click', () => goToSlide(1));
+        document.getElementById('coverSpeakBtn').addEventListener('click', () => {
+          setSplitStage(true);
+          if (!isVoiceActive) toggleVoice();
+        });
+      } else {
+        const extraVisual = s.kind === 'sandbox'
+          ? `
+            <div class="feature-strip sandbox-wrap">
+              <div class="sandbox-presets">
+                <button type="button" class="pill-btn" data-preset="Chup kr b3w4k00f, tu ek gh*tiyaaa l0s3r hai">Leetspeak Hate</button>
+                <button type="button" class="pill-btn" data-preset="Arre pagal bro kya op clutch maara haha!">Friendly Desi Hype</button>
+                <button type="button" class="pill-btn" data-preset="Tu ek ghatiya l0s3r hai yaar">Partial Span Mask</button>
+              </div>
+              <div class="sandbox-input-row">
+                <input type="text" class="sandbox-input" id="sandboxInput" value="Chup kr b3w4k00f, tu ek gh*tiyaaa l0s3r hai" aria-label="Test Hinglish comment" />
+              </div>
+              <div class="sandbox-result" id="sandboxResult"></div>
+            </div>
+          `
+          : (currentSlide === 14)
+          ? `
+            <div class="feature-strip">
+              <svg viewBox="0 0 880 105" style="width:100%;height:94px;" aria-label="Animated Hybrid Signal Flow">
+                <path d="M 165 52 L 265 52" fill="none" stroke="#EC4899" stroke-width="2.5" class="flow-dash"/>
+                <path d="M 445 40 C 520 12, 610 12, 690 42" fill="none" stroke="#FB7185" stroke-width="3" class="flow-dash"/>
+                <path d="M 445 64 C 490 88, 520 88, 550 88" fill="none" stroke="#F97316" stroke-width="2.2" class="flow-dash"/>
+                <path d="M 670 88 C 685 88, 692 75, 698 62" fill="none" stroke="#F97316" stroke-width="2.2" class="flow-dash"/>
+                <rect x="10" y="24" width="155" height="56" rx="14" fill="rgba(236,72,153,0.12)" stroke="#EC4899"/>
+                <text x="87" y="47" text-anchor="middle" fill="#EC4899" font-family="IBM Plex Mono" font-size="9">LIVE INGRESS</text>
+                <text x="87" y="65" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">50+ msg/sec</text>
+                <rect x="265" y="18" width="180" height="68" rx="16" fill="rgba(251,113,133,0.14)" stroke="#FB7185" stroke-width="1.8"/>
+                <text x="355" y="42" text-anchor="middle" fill="#FB7185" font-family="IBM Plex Mono" font-size="9">TIER 1 · 0.53 MS</text>
+                <text x="355" y="61" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700">SENTINAL Edge</text>
+                <rect x="550" y="64" width="120" height="36" rx="10" fill="rgba(249,115,22,0.16)" stroke="#F97316"/>
+                <text x="610" y="86" text-anchor="middle" fill="#F97316" font-family="IBM Plex Mono" font-size="10">Gemini 3.8</text>
+                <rect x="692" y="22" width="176" height="60" rx="14" fill="rgba(251,191,36,0.12)" stroke="#FBBF24"/>
+                <text x="780" y="46" text-anchor="middle" fill="#FBBF24" font-family="IBM Plex Mono" font-size="9">TIER 3 · AUDIT</text>
+                <text x="780" y="65" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">Warden Mask</text>
+              </svg>
+            </div>
+          `
+          : '';
+
+        pptPanel.innerHTML = `
+          <div class="slide-header">
+            <div>
+              <div class="kicker">SLIDE ${s.folio} · ${s.act}</div>
+              <h2 class="headline">${s.title}</h2>
+              <p class="slide-summary">${s.subtitle}</p>
+            </div>
+          </div>
+          <div class="beat-progress-track">
+            <div class="beat-progress-fill" style="width:${Math.round(((activeBeat + 1) / s.beats.length) * 100)}%"></div>
+          </div>
+          <div class="sections-grid ${s.kind === 'sandbox' ? 'is-sandbox-beats' : ''}">
+            ${s.beats.map((b, idx) => `
+              <button type="button" class="section-card ${idx === activeBeat ? 'is-spotlight' : (isVoiceActive ? 'is-dimmed' : '')}" style="--card-accent:${b.accent}" data-beat-card="${idx}">
+                <div class="card-top">
+                  <div class="card-tag-wrap">
+                    <span class="card-num">0${idx + 1}</span>
+                    <span class="card-tag">${b.tag}</span>
+                  </div>
+                  <span class="card-metric">${b.metric}</span>
+                </div>
+                <div class="card-title">${b.title}</div>
+                <p class="card-detail">${b.detail}</p>
+              </button>
+            `).join('')}
+          </div>
+          ${extraVisual}
+        `;
+
+        pptPanel.querySelectorAll('.section-card').forEach(card => {
+          card.addEventListener('click', () => setActiveBeat(Number(card.dataset.beatCard), true));
+          // Subtle 3D tilt hover physics
+          card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const rx = ((e.clientY - rect.top) / rect.height - 0.5) * -5;
+            const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 5;
+            card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translate3d(0,-4px,0)`;
+          });
+          card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+        });
+
+        if (s.kind === 'sandbox') {
+          const inp = document.getElementById('sandboxInput');
+          const resEl = document.getElementById('sandboxResult');
+          const updateSandbox = () => {
+            const out = evaluateHinglish(inp.value);
+            resEl.innerHTML = `
+              <div class="sandbox-box"><div class="sandbox-box-lbl">01 · X-Ray Decoded</div><div class="sandbox-box-val">${out.decoded}</div></div>
+              <div class="sandbox-box"><div class="sandbox-box-lbl">02 · SENTINAL Call</div><div class="sandbox-box-val" style="color:${out.color}">${out.verdict} (P=${out.prob})</div></div>
+              <div class="sandbox-box"><div class="sandbox-box-lbl">03 · Warden Masked</div><div class="sandbox-box-val">${out.masked}</div></div>
+            `;
+          };
+          inp.addEventListener('input', updateSandbox);
+          pptPanel.querySelectorAll('[data-preset]').forEach(b => {
+            b.addEventListener('click', () => { inp.value = b.dataset.preset; updateSandbox(); });
+          });
+          updateSandbox();
+        }
+      }
+
+      syncOrbTarget();
+      setActiveBeat(0, false);
+    }
+
+    function stopSpeechPlayback() {
+      clearInterval(beatTimer);
+      clearTimeout(speechFallbackTimer);
+      if (fetchAbort) { fetchAbort.abort(); fetchAbort = null; }
+      if (audioEl) { audioEl.pause(); audioEl.onended = null; audioEl.currentTime = 0; }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      orbState.isSpeaking = false;
+      voiceHud.classList.remove('speaking');
+    }
+
+    async function speakCurrentSlide() {
+      stopSpeechPlayback();
+      if (!isVoiceActive) return;
+
+      const s = SLIDES[currentSlide];
+      setActiveBeat(0, false);
+      const cacheKey = `genz-v2:${selectedVoiceId}:${currentSlide}`;
+
+      const startSyntheticBeats = (estSeconds) => {
+        const started = performance.now();
+        clearInterval(beatTimer);
+        beatTimer = setInterval(() => {
+          const prog = Math.min(0.99, (performance.now() - started) / (estSeconds * 1000));
+          let idx = 0;
+          for (let i = 0; i < s.beats.length; i++) if (prog >= s.beats[i].r) idx = i;
+          if (idx !== activeBeat) setActiveBeat(idx, false);
+        }, 160);
+      };
+
+      // Try live Neural TTS server first (when served from the app), auto-fallback to Web Speech offline
+      if (location.protocol.startsWith('http')) {
+        try {
+          let url = audioCache.get(cacheKey);
+          if (!url) {
+            fetchAbort = new AbortController();
+            const res = await fetch('/api/orb-voice', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ slideIndex: currentSlide, freeNeuralVoiceId: selectedVoiceId }),
+              signal: fetchAbort.signal
+            });
+            const data = await res.json();
+            if (!res.ok || !data.audioBase64) throw new Error('fallback');
+            const bin = atob(data.audioBase64);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            url = URL.createObjectURL(new Blob([bytes], { type: data.mimeType || 'audio/mpeg' }));
+            audioCache.set(cacheKey, url);
+          }
+
+          if (!audioEl) audioEl = new Audio();
+          audioEl.src = url;
+          audioEl.onended = () => {
+            clearInterval(beatTimer);
+            orbState.isSpeaking = false;
+            voiceHud.classList.remove('speaking');
+            if (autoAdvance && currentSlide < SLIDES.length - 1) {
+              setTimeout(() => goToSlide(currentSlide + 1), 950);
+            }
+          };
+          await audioEl.play();
+          orbState.isSpeaking = true;
+          voiceHud.classList.add('speaking');
+          clearInterval(beatTimer);
+          beatTimer = setInterval(() => {
+            if (audioEl && Number.isFinite(audioEl.duration) && audioEl.duration > 0) {
+              const prog = audioEl.currentTime / audioEl.duration;
+              let idx = 0;
+              for (let i = 0; i < s.beats.length; i++) if (prog >= s.beats[i].r) idx = i;
+              if (idx !== activeBeat) setActiveBeat(idx, false);
+            }
+          }, 120);
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
+      // Offline / File:// Fallback via Web Speech API + Timed Beat Choreography
+      orbState.isSpeaking = true;
+      voiceHud.classList.add('speaking');
+      const estSecs = Math.max(8, s.speech.split(' ').length / 2.65);
+      startSyntheticBeats(estSecs);
+
+      if ('speechSynthesis' in window) {
+        const utt = new SpeechSynthesisUtterance(s.speech);
+        utt.rate = 1.04;
+        utt.onend = () => {
+          clearInterval(beatTimer);
+          orbState.isSpeaking = false;
+          voiceHud.classList.remove('speaking');
+          if (autoAdvance && currentSlide < SLIDES.length - 1) {
+            setTimeout(() => goToSlide(currentSlide + 1), 900);
+          }
+        };
+        window.speechSynthesis.speak(utt);
+      } else {
+        speechFallbackTimer = setTimeout(() => {
+          clearInterval(beatTimer);
+          orbState.isSpeaking = false;
+          voiceHud.classList.remove('speaking');
+        }, estSecs * 1000);
+      }
+    }
+
+    function setSplitStage(next) {
+      isSplitStage = next;
+      document.body.classList.toggle('split-stage', isSplitStage);
+      document.getElementById('btnStage').classList.toggle('active', isSplitStage);
+      renderSlide();
+    }
+
+    function toggleVoice() {
+      isVoiceActive = !isVoiceActive;
+      document.getElementById('btnVoice').classList.toggle('active', isVoiceActive);
+      voiceHud.classList.toggle('visible', isVoiceActive);
+      if (isVoiceActive) {
+        if (!isSplitStage) setSplitStage(true);
+        speakCurrentSlide();
+      } else {
+        stopSpeechPlayback();
+        renderSlide();
+      }
+    }
+
+    function toggleTheme() {
+      isLightMode = !isLightMode;
+      document.body.setAttribute('data-light', isLightMode ? 'true' : 'false');
+      document.getElementById('btnTheme').textContent = isLightMode ? 'Dark Orb' : 'Light Orb';
+      document.getElementById('btnTheme').classList.toggle('active', isLightMode);
+      syncOrbTarget();
+    }
+
+    function goToSlide(idx) {
+      const clamped = Math.max(0, Math.min(SLIDES.length - 1, idx));
+      if (clamped === currentSlide) return;
+      currentSlide = clamped;
+      activeBeat = 0;
+      renderSlide();
+      if (isVoiceActive) speakCurrentSlide();
+    }
+
+    /* Initialize Chrome, Voice Chips, Progress Segments & Overview Grid */
+    function initDeck() {
+      progressSegments.innerHTML = SLIDES.map((s, i) =>
+        `<button type="button" class="seg" data-idx="${i}" title="Slide ${s.folio}: ${s.title}"></button>`
+      ).join('');
+      progressSegments.querySelectorAll('.seg').forEach(btn => {
+        btn.addEventListener('click', () => goToSlide(Number(btn.dataset.idx)));
+      });
+
+      hudVoiceList.innerHTML = VOICES.map(v =>
+        `<button type="button" class="voice-chip ${v.id === selectedVoiceId ? 'active' : ''}" data-vid="${v.id}">${v.label}</button>`
+      ).join('');
+      hudVoiceList.querySelectorAll('.voice-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedVoiceId = btn.dataset.vid;
+          hudVoiceList.querySelectorAll('.voice-chip').forEach(c => c.classList.toggle('active', c.dataset.vid === selectedVoiceId));
+          if (isVoiceActive) speakCurrentSlide();
+        });
+      });
+
+      overviewGrid.innerHTML = SLIDES.map((s, i) => `
+        <button type="button" class="ov-card" data-ov="${i}">
+          <div class="kicker" style="font-size:10px;">${s.folio} · ${s.act.split('·')[0]}</div>
+          <div style="margin-top:5px;font-family:var(--font-display);font-weight:700;font-size:14px;color:var(--ink-strong);">${s.title}</div>
+        </button>
+      `).join('');
+      overviewGrid.querySelectorAll('.ov-card').forEach(btn => {
+        btn.addEventListener('click', () => {
+          overviewModal.classList.remove('open');
+          goToSlide(Number(btn.dataset.ov));
+        });
+      });
+
+      document.getElementById('brandHome').addEventListener('click', () => goToSlide(0));
+      document.getElementById('btnPrev').addEventListener('click', () => goToSlide(currentSlide - 1));
+      document.getElementById('btnNext').addEventListener('click', () => goToSlide(currentSlide + 1));
+      document.getElementById('btnVoice').addEventListener('click', toggleVoice);
+      document.getElementById('btnStage').addEventListener('click', () => setSplitStage(!isSplitStage));
+      document.getElementById('btnTheme').addEventListener('click', toggleTheme);
+      document.getElementById('btnOverview').addEventListener('click', () => {
+        overviewGrid.querySelectorAll('.ov-card').forEach((c, i) => c.classList.toggle('current', i === currentSlide));
+        overviewModal.classList.add('open');
+      });
+      document.getElementById('btnCloseOverview').addEventListener('click', () => overviewModal.classList.remove('open'));
+      document.getElementById('btnReplay').addEventListener('click', speakCurrentSlide);
+      document.getElementById('btnStopVoice').addEventListener('click', () => { if (isVoiceActive) toggleVoice(); });
+      document.getElementById('btnAutoAdvance').addEventListener('click', (e) => {
+        autoAdvance = !autoAdvance;
+        e.currentTarget.classList.toggle('active', autoAdvance);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        if (e.key === 'Escape') { overviewModal.classList.remove('open'); return; }
+        if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); goToSlide(currentSlide + 1); }
+        else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); goToSlide(currentSlide - 1); }
+        else if (e.key === 'c' || e.key === 'C') { toggleTheme(); }
+        else if (e.key === 'v' || e.key === 'V') { toggleVoice(); }
+        else if (e.key === 's' || e.key === 'S') { setSplitStage(!isSplitStage); }
+        else if (e.key === 'o' || e.key === 'O') { overviewModal.classList.toggle('open'); }
+      });
+
+      window.addEventListener('resize', syncOrbTarget);
+      initRinglessWebGLOrb();
+      renderSlide();
+    }
+
+    initDeck();
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "SENTINAL — Cinematic Hinglish Cyberbullying Shield Keynote",
+  "description": "Cinematic interactive keynote presentation for SENTINAL: 120K+ S-PRISM and Gemini 3.8 Flash powered Hinglish cyberbullying detection engine (95.1% Macro F1, 0.53ms edge latency).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

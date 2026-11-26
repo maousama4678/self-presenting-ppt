@@ -1,0 +1,441 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Clash Display', 'Satoshi', sans-serif;
+    --font-sans: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Pink-to-Orange Sunset Obsidian Minimal Palette */
+    --stage-bg: #09040A;
+    --stage-surface: rgba(18, 8, 16, 0.8);
+    --stage-surface-alt: rgba(26, 12, 22, 0.68);
+    --stage-ink: #F5DEE4;
+    --stage-ink-strong: #FFF8F6;
+    --stage-ink-muted: #C29AA5;
+    --stage-rule: rgba(255, 198, 212, 0.11);
+    --stage-rule-strong: rgba(249, 115, 22, 0.42);
+    --stage-accent: #FB7185;
+    --stage-accent-2: #F97316;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(255, 188, 204, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(10, 2, 8, 0.85);
+  }
+
+  /* All 6 semantic atmospheres share the cohesive sunset obsidian void with subtle pink-to-orange shifts */
+  [data-atmosphere='parchment'] {
+    --stage-bg: #09040A;
+    --stage-surface: rgba(18, 8, 16, 0.8);
+    --stage-surface-alt: rgba(26, 12, 22, 0.68);
+    --stage-ink: #F5DEE4;
+    --stage-ink-strong: #FFF8F6;
+    --stage-ink-muted: #C29AA5;
+    --stage-rule: rgba(255, 198, 212, 0.11);
+    --stage-rule-strong: rgba(236, 72, 153, 0.42);
+    --stage-accent: #F472B6;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(244, 114, 182, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(10, 2, 8, 0.85);
+  }
+
+  [data-atmosphere='marsala'] {
+    --stage-bg: #0B0409;
+    --stage-surface: rgba(20, 8, 15, 0.8);
+    --stage-surface-alt: rgba(29, 12, 20, 0.68);
+    --stage-ink: #F8E0E4;
+    --stage-ink-strong: #FFF8F6;
+    --stage-ink-muted: #C79FA8;
+    --stage-rule: rgba(255, 192, 204, 0.11);
+    --stage-rule-strong: rgba(251, 113, 133, 0.44);
+    --stage-accent: #FB7185;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(251, 113, 133, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(12, 2, 8, 0.85);
+  }
+
+  [data-atmosphere='smeraldo'] {
+    --stage-bg: #0A0508;
+    --stage-surface: rgba(20, 10, 14, 0.8);
+    --stage-surface-alt: rgba(29, 14, 18, 0.68);
+    --stage-ink: #F9E4DC;
+    --stage-ink-strong: #FFF9F5;
+    --stage-ink-muted: #C8A49B;
+    --stage-rule: rgba(255, 210, 190, 0.11);
+    --stage-rule-strong: rgba(251, 146, 60, 0.44);
+    --stage-accent: #FB923C;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(251, 146, 60, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(12, 4, 6, 0.85);
+  }
+
+  [data-atmosphere='indigo'] {
+    --stage-bg: #0A040B;
+    --stage-surface: rgba(19, 8, 17, 0.8);
+    --stage-surface-alt: rgba(28, 12, 24, 0.68);
+    --stage-ink: #F6DFEA;
+    --stage-ink-strong: #FFF8FA;
+    --stage-ink-muted: #C19AB0;
+    --stage-rule: rgba(255, 196, 224, 0.11);
+    --stage-rule-strong: rgba(236, 72, 153, 0.44);
+    --stage-accent: #EC4899;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(236, 72, 153, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(12, 2, 10, 0.85);
+  }
+
+  [data-atmosphere='plum'] {
+    --stage-bg: #0B0509;
+    --stage-surface: rgba(21, 10, 15, 0.8);
+    --stage-surface-alt: rgba(31, 14, 20, 0.68);
+    --stage-ink: #F9E3DE;
+    --stage-ink-strong: #FFF8F5;
+    --stage-ink-muted: #CBA09A;
+    --stage-rule: rgba(255, 206, 192, 0.11);
+    --stage-rule-strong: rgba(249, 115, 22, 0.46);
+    --stage-accent: #F97316;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(249, 115, 22, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(12, 4, 6, 0.85);
+  }
+
+  [data-atmosphere='vermilion'] {
+    --stage-bg: #0B0408;
+    --stage-surface: rgba(20, 9, 15, 0.8);
+    --stage-surface-alt: rgba(30, 14, 20, 0.68);
+    --stage-ink: #F9E1E0;
+    --stage-ink-strong: #FFF8F6;
+    --stage-ink-muted: #C99D9D;
+    --stage-rule: rgba(255, 200, 196, 0.11);
+    --stage-rule-strong: rgba(255, 107, 74, 0.46);
+    --stage-accent: #FF6B4A;
+    --stage-accent-fg: #09040A;
+    --glass-sheen: rgba(255, 107, 74, 0.09);
+    --glass-shadow: 0 20px 48px -24px rgba(12, 3, 6, 0.85);
+  }
+
+  /* Warm Blush Light Mode (Toggle via 'C' or Footer Switch) */
+  [data-light-mode='true'],
+  [data-light-mode='true'] [data-atmosphere] {
+    --stage-bg: #FFF6F4;
+    --stage-surface: rgba(255, 255, 255, 0.9);
+    --stage-surface-alt: rgba(255, 243, 240, 0.86);
+    --stage-ink: #3B1A26;
+    --stage-ink-strong: #1C0A12;
+    --stage-ink-muted: #7C4D5D;
+    --stage-rule: rgba(157, 23, 77, 0.1);
+    --stage-rule-strong: rgba(234, 88, 12, 0.4);
+    --stage-accent: #DB2777;
+    --stage-accent-fg: #FFFFFF;
+    --glass-sheen: rgba(255, 255, 255, 0.92);
+    --glass-shadow: 0 18px 40px -22px rgba(157, 23, 77, 0.12);
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #09040A;
+    color: var(--stage-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 420ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 320ms ease;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #FB7185;
+    outline-offset: 2px;
+  }
+}
+
+/* Whisper-Soft Ambient Pink-to-Orange Stage Glow (Zero Backdrop-Filter Overhead) */
+.sunset-stage-bg {
+  background-color: #09040A;
+  background-image:
+    radial-gradient(58% 50% at 15% 14%, rgba(236, 72, 153, 0.11) 0%, rgba(236, 72, 153, 0) 70%),
+    radial-gradient(54% 48% at 86% 86%, rgba(249, 115, 22, 0.11) 0%, rgba(249, 115, 22, 0) 72%);
+}
+
+[data-light-mode='true'].sunset-stage-bg {
+  background-color: #FFF6F4;
+  background-image:
+    radial-gradient(58% 50% at 14% 12%, rgba(244, 114, 182, 0.13) 0%, rgba(244, 114, 182, 0) 68%),
+    radial-gradient(56% 50% at 86% 88%, rgba(251, 146, 60, 0.13) 0%, rgba(251, 146, 60, 0) 70%);
+}
+
+/* Architectural Clash Display Typography */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.025em;
+  word-spacing: 0.16em;
+  text-wrap: balance;
+}
+
+.font-display.tracking-tight {
+  letter-spacing: 0.02em;
+  word-spacing: 0.15em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Difference Blend Mode from Sentinal Intelligence Core Reference */
+.blend-text {
+  mix-blend-mode: difference;
+  color: #ffffff;
+}
+
+[data-light-mode='true'] .blend-text {
+  mix-blend-mode: normal;
+  color: var(--stage-ink-strong);
+  text-shadow:
+    0 2px 26px rgba(255, 246, 244, 0.94),
+    0 0 10px rgba(255, 246, 244, 0.78);
+}
+
+
+
+/* Crisp Zero-Backdrop-Filter Sunset Obsidian Surface (Optimal WebGL FPS & SwiftShader Safety) */
+.prism-glass {
+  background: var(--stage-surface);
+  border: 1px solid var(--stage-rule);
+  box-shadow: inset 0 1px 0 var(--glass-sheen), var(--glass-shadow);
+}
+
+.prism-glass-soft {
+  background: var(--stage-surface-alt);
+  border: 1px solid var(--stage-rule);
+  box-shadow: inset 0 1px 0 var(--glass-sheen);
+}
+
+/* Hot Pink → Coral → Tangerine Orange Spectrum Text */
+.prism-text-gradient {
+  background: linear-gradient(105deg, #EC4899 0%, #FB7185 48%, #F97316 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-light-mode='true'] .prism-text-gradient {
+  background: linear-gradient(105deg, #BE185D 0%, #E11D48 50%, #EA580C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Signature Upward Pink-to-Orange Sweep-Fill CTA Pill */
+.core-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  overflow: hidden;
+  border-radius: 9999px;
+  border: 1px solid rgba(251, 113, 133, 0.48);
+  background: rgba(20, 9, 17, 0.72);
+  color: #FFF8F6;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  transition: border-color 300ms ease, color 300ms ease, transform 220ms ease;
+  cursor: pointer;
+}
+
+.core-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, #EC4899 0%, #FB7185 48%, #F97316 100%);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+}
+
+.core-cta:hover {
+  border-color: #FB923C;
+  color: #09040A;
+}
+
+.core-cta:hover::before {
+  transform: scaleY(1);
+}
+
+.core-cta > * {
+  position: relative;
+  z-index: 1;
+}
+
+[data-light-mode='true'] .core-cta {
+  border-color: rgba(190, 24, 93, 0.36);
+  background: rgba(255, 255, 255, 0.88);
+  color: #1C0A12;
+}
+
+[data-light-mode='true'] .core-cta::before {
+  background: linear-gradient(105deg, #DB2777 0%, #F43F5E 50%, #EA580C 100%);
+}
+
+[data-light-mode='true'] .core-cta:hover {
+  border-color: #EA580C;
+  color: #FFFFFF;
+}
+
+/* Slide Stage Layering */
+.slide-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: opacity 440ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 540ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0ms linear 440ms;
+}
+
+.slide-stage.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+  z-index: 20;
+  transition: opacity 440ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 540ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0ms linear 0ms;
+}
+
+.slide-stage.is-inactive {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* 8 Distinct Kinetic Transitions */
+.tx-citrus-rise.is-inactive { transform: translate3d(0, 26px, 0) scale(0.99); }
+.tx-arch-glide.is-inactive { transform: translate3d(38px, 0, 0) scale(0.985); }
+.tx-ribbon-sweep.is-inactive { transform: translate3d(-36px, 0, 0); }
+.tx-mosaic-drop.is-inactive { transform: translate3d(0, -22px, 0) scale(0.99); }
+.tx-prism-bloom.is-inactive { transform: scale(0.968); }
+.tx-velvet-curtain.is-inactive { transform: translate3d(0, 20px, 0) scale(1.012); }
+.tx-folio-turn.is-inactive { transform: translate3d(26px, 8px, 0); }
+.tx-sunlit-fade.is-inactive { transform: scale(1.018); }
+
+/* Choreographed Kinetic Staggers */
+@keyframes prismReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slide-stage.is-active .agr-fade {
+  animation: prismReveal 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.slide-stage.is-active .agr-fade.delay-1 { animation-delay: 70ms; }
+.slide-stage.is-active .agr-fade.delay-2 { animation-delay: 140ms; }
+.slide-stage.is-active .agr-fade.delay-3 { animation-delay: 210ms; }
+.slide-stage.is-active .agr-fade.delay-4 { animation-delay: 280ms; }
+
+/* Animated SVG Signal Dash Flow */
+@keyframes prismDashFlow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+.prism-flow-line {
+  stroke-dasharray: 7 7;
+  animation: prismDashFlow 1.8s linear infinite;
+}
+
+/* Live Orb Voice Equalizer Bars */
+@keyframes orbWavePulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scaleY(1.15);
+    opacity: 1;
+  }
+}
+.orb-wave-bar {
+  animation: orbWavePulse 680ms ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Kinetic Beat Spotlight & Sheen Animations (GPU Compositor Only) */
+@keyframes sunsetSheenSweep {
+  0% {
+    transform: translate3d(-110%, 0, 0) skewX(-16deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.48;
+  }
+  60% {
+    opacity: 0.12;
+  }
+  100% {
+    transform: translate3d(135%, 0, 0) skewX(-16deg);
+    opacity: 0;
+  }
+}
+
+.sunset-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(251, 146, 60, 0.24) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: sunsetSheenSweep 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes beatSpotlightLift {
+  from {
+    transform: translate3d(0, 6px, 0) scale(0.99);
+  }
+  to {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.beat-active-card {
+  animation: beatSpotlightLift 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-stage,
+  .slide-stage.is-active .agr-fade,
+  .prism-flow-line,
+  .orb-wave-bar,
+  .beat-active-card,
+  .sunset-sheen::after {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+}
